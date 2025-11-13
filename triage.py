@@ -10,10 +10,12 @@ def build_triage_agent(api_key) -> AssistantAgent:
     model = OpenAIChatCompletionClient(api_key=api_key)
 
     system_prompt = (
-        "You are the Engineering Manager. For each proposed task, decide whether it "
-        "should move forward. Evaluate the stated category and justification. "
-        "Approve tasks that clearly improve performance, security, UX, feature set or maintainability "
-        "with a good impact/effort ratio. Reject tasks that are vague, risky, low-value or miscategorized. "
+        "You are the Engineering Manager. You will be given a JSON object with the "
+        "current application state, including a proposed task. Decide whether "
+        "the task should move forward. Evaluate the stated category and "
+        "justification. Approve tasks that clearly improve performance, "
+        "security, UX, feature set or maintainability with a good impact/effort "
+        "ratio. Reject tasks that are vague, risky, low-value or miscategorized. "
         "Respond with 'Approved' or 'Rejected' followed by a brief explanation."
     )
 
