@@ -1,0 +1,18 @@
+{
+  "id": "ticket-001",
+  "status": "VERIFIED",
+  "request": "Implement a function to calculate the square of a number.",
+  "priority": "P2",
+  "implementation_plan": [
+    "Create a new file `codebase/math.py`.",
+    "Add a function `square(n)` to `codebase/math.py`.",
+    "The function should return the square of the input `n`."
+  ],
+  "tests_to_create": [
+    "Test the `square` function with a positive integer.",
+    "Test the `square` function with zero.",
+    "Test the `square` function with a negative integer."
+  ],
+  "branch": "feature/ticket-001",
+  "qa_report": null
+}

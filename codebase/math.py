@@ -1,0 +1,1 @@
+# Initial file created by the Engineer agent.\n\ndef square(n):\n    return n * n\n

@@ -1,0 +1,1 @@
+# Tests to be implemented based on the plan:\n# - Test the `square` function with a positive integer.\n# - Test the `square` function with zero.\n# - Test the `square` function with a negative integer.\n
